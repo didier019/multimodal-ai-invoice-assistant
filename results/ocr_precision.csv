@@ -1,0 +1,7 @@
+condicion,ok_factura_no,ok_fecha,ok_total,ok_todo,precision_campos
+limpia,100.0,100.0,100.0,100.0,100.0
+ruido,75.0,87.5,100.0,75.0,87.5
+rotada,100.0,100.0,100.0,100.0,100.0
+baja_resolucion,100.0,100.0,100.0,100.0,100.0
+bajo_contraste,100.0,100.0,100.0,100.0,100.0
+GLOBAL,95.0,97.5,100.0,95.0,97.5

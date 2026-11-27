@@ -1,0 +1,4 @@
+doc_id,titulo,texto
+DEMO01,Recargos,El pago tardío genera un recargo del 2 % sobre el total de la factura.
+DEMO02,Pagos,La factura se puede pagar mediante transferencia bancaria.
+DEMO03,Vencimiento,La fecha de vencimiento aparece en cada factura.

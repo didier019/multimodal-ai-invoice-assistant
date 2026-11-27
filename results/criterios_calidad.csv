@@ -1,0 +1,8 @@
+indicador,valor,umbral,regla,cumple
+OCR campos,0.975,0.9,min,True
+OCR total,1.0,1.0,min,True
+WER original,0.041666666666666664,0.15,max,True
+QA EM original,0.25,0.75,min,False
+QA F1 original,0.6325757575757576,0.8,min,False
+Éxito global,0.8,0.9,min,False
+Recargo correcto,1.0,1.0,min,True
