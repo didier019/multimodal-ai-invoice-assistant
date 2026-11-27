@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+insumos_s15/
+resultados_s15/
+*.wav
+*.ogg
+*.mp3
+*.zip

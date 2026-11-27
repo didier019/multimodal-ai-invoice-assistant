@@ -1,0 +1,16 @@
+numpy
+pandas
+matplotlib
+opencv-python-headless
+pytesseract
+faster-whisper
+soundfile
+scipy
+transformers>=4.40,<5
+torch
+scikit-learn
+sentencepiece
+protobuf
+python-docx
+ipython
+streamlit
